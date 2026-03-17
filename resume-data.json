@@ -1,0 +1,140 @@
+{
+  "basics": {
+    "name": "Dipak Pawar",
+    "title": "Frontend Developer",
+    "summary": "Frontend Developer with 2+ years of experience building responsive, high-performance web applications using React.js, Next.js, TypeScript, and modern UI frameworks. Skilled in translating Figma designs into pixel-perfect UIs and consuming REST APIs. Strong understanding of reusable components, responsive design, and performance optimization.",
+    "email": "dipakpawar5606@gmail.com",
+    "phone": "+91-8600405446",
+    "links": {
+      "github": "Github",
+      "linkedin": "LinkedIn"
+    },
+    "location": "Ahmedabad"
+  },
+  "education": [
+    {
+      "institution": "Masai School",
+      "studyType": "Full Stack Web Development",
+      "startDate": "",
+      "endDate": ""
+    },
+    {
+      "institution": "Guru Gobind Singh College of Engineering",
+      "studyType": "Mechanical Engineering (BE)",
+      "startDate": "Feb 2018",
+      "endDate": "Sep 2021",
+      "location": "Nashik"
+    },
+    {
+      "institution": "Amrutvahini Polytechnic",
+      "studyType": "Mechanical Engineering (Diploma)",
+      "startDate": "Jun 2014",
+      "endDate": "Jun 2017",
+      "location": "Sangamner"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Equitysoft Technology",
+      "position": "Software Engineer",
+      "startDate": "May 2025",
+      "endDate": "Present",
+      "location": "Ahmedabad",
+      "highlights": [
+        "Successfully completed 10+ projects, including 3 projects as a lead, ensuring on-time delivery while improving overall team efficiency",
+        "Lead a team to manage client communication, requirement gathering, and smooth execution of deliverables, ensuring high client satisfaction",
+        "Took ownership of end-to-end project execution, driving high-quality delivery and effective collaboration across teams",
+        "Improved code quality and reduced functionality bugs by introducing TypeScript and following clean, scalable, and maintainable coding practices",
+        "Enhanced SEO and analytics tracking through Next.js and Google Analytics integration",
+        "Collaborated with UI/UX designers to translate design prototypes into responsive, user-friendly components using Tailwind CSS and Material UI",
+        "Improved performance and reduced load times by implementing lazy loading, memoization, and component-level optimization",
+        "Mentored junior developers and improved overall code quality and structure across projects"
+      ]
+    },
+    {
+      "company": "Braintain",
+      "position": "Jr.MERN Stack Developer",
+      "startDate": "September 2024",
+      "endDate": "April 2025",
+      "location": "Ahmedabad",
+      "highlights": [
+        "Oversaw the Braintain Admin Panel's frontend development and made sure that the project's objectives were met",
+        "Introduced a visually appealing UI, enhancing the user experience and navigation within the admin panel",
+        "Developed admin features including user management, activity tracking, and sub-admin setup",
+        "Started contributing to team meetings and actively participated in code reviews, sprint planning, and technical discussions",
+        "Utilized Redux for state management, resulting in a 25% reduction in code complexity and a 15% increase in productivity",
+        "Integrated REST APIs and worked with technologies like Firebase and Socket.IO to build real-time and scalable application features",
+        "Collaborated closely with senior developers to ensure smooth development workflows and consistent code quality"
+      ]
+    },
+    {
+      "company": "Web Development Company",
+      "position": "Associate Frontend Developer",
+      "startDate": "July 2023",
+      "endDate": "August 2024",
+      "location": "Ahmedabad",
+      "highlights": [
+        "Developed admin features including user management, activity tracking, infinite scrolling, and sub-admin setup"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "GiveX India",
+      "description": "Developed a scalable and high-performance reward management platform using Next.js, TypeScript, and Redux Toolkit. The system provides live reward offers, coupons, partner management, real-time engagement, and automated reward distribution. It is fully SEO-optimized, integrated with Google Analytics, and built to handle over 1,000 active users smoothly, supporting efficient reward operations and partner workflows.",
+      "technologies": ["Next.js", "TypeScript", "Redux Toolkit", "Google Analytics"],
+      "metrics": {
+        "activeUsers": "1,000+",
+        "features": "Live reward offers, coupons, partner management, real-time engagement, automated reward distribution"
+      }
+    }
+  ],
+  "skills": {
+    "languages": ["JavaScript", "TypeScript"],
+    "frontend": ["React.js", "Redux", "Next.js", "Angular.js", "TypeScript", "HTML", "CSS", "Material UI", "ShadCN", "Tailwind CSS"],
+    "backend": ["Node.js", "Express.js", "REST APIs", "Socket.IO"],
+    "databases": ["MongoDB", "SQL"],
+    "tools": ["Git", "Firebase", "Socket.IO", "Google Analytics", "NextAuth"]
+  },
+  "achievements": [
+    {
+      "title": "25% Reduction in Code Complexity",
+      "context": "Utilized Redux for state management at Braintain",
+      "type": "productivity"
+    },
+    {
+      "title": "15% Increase in Productivity",
+      "context": "Through optimized state management implementation",
+      "type": "productivity"
+    },
+    {
+      "title": "1,000+ Active Users Supported",
+      "context": "GiveX India platform built to handle seamlessly",
+      "type": "scale"
+    },
+    {
+      "title": "10+ Projects Completed",
+      "context": "Successfully delivered at Equitysoft Technology, including 3 as lead",
+      "type": "delivery"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Appreciation Award",
+      "issuer": "Equitysoft Technology",
+      "description": "Received for performance and contribution to successful project deliveries"
+    },
+    {
+      "title": "Team Contribution Recognition",
+      "issuer": "EquitySoft Technology",
+      "description": "Honored for successful team contribution to the GiveX India project launch, achieving key client satisfaction and technical excellence"
+    }
+  ],
+  "certifications": [],
+  "extra": {
+    "currentRole": "Software Engineer at Equitysoft Technology",
+    "yearsOfExperience": "2+",
+    "specialization": "Frontend Development with full-stack capabilities",
+    "notableTechStack": "Next.js, TypeScript, Google Analytics, NextAuth"
+  }
+}
